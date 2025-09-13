@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="cadastro-container">
+    <h1>Formulário de Cadastro</h1>
+    <form action="#" method="post" enctype="multipart/form-data">
+
+      <fieldset>
+        <legend>Informações Pessoais</legend>
+
+        <label>Nome Completo:
+          <input type="text" name="nome_completo" required>
+        </label>
+
+        <label>Data de Nascimento:
+          <input type="date" name="data_nascimento" required>
+        </label>
+
+        <label>CPF:
+          <input type="text" name="cpf" required>
+        </label>
+
+        <label>RG:
+          <input type="text" name="rg" required>
+        </label>
+
+        <label>Gênero:</label>
+        <label><input type="radio" name="genero" value="masculino"> Masculino</label>
+        <label><input type="radio" name="genero" value="feminino"> Feminino</label>
+        <label><input type="radio" name="genero" value="outro"> Outro</label>
+
+        <label>Estado Civil:
+          <select name="estado_civil">
+            <option value="">Selecione</option>
+            <option value="solteiro">Solteiro</option>
+            <option value="casado">Casado</option>
+            <option value="divorciado">Divorciado</option>
+            <option value="viuvo">Viúvo</option>
+          </select>
+        </label>
+
+        <label>Nacionalidade:
+          <input type="text" name="nacionalidade">
+        </label>
+
+        <label>Naturalidade:
+          <input type="text" name="naturalidade_cidade" placeholder="Cidade">
+          <input type="text" name="naturalidade_estado" placeholder="Estado">
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Endereço</legend>
+        <input type="text" name="cep" placeholder="CEP" required>
+        <input type="text" name="rua" placeholder="Rua" required>
+        <input type="text" name="numero" placeholder="Número" required>
+        <input type="text" name="complemento" placeholder="Complemento">
+        <input type="text" name="bairro" placeholder="Bairro" required>
+        <input type="text" name="cidade" placeholder="Cidade" required>
+        <input type="text" name="estado" placeholder="Estado" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Contato</legend>
+        <input type="tel" name="telefone" placeholder="Telefone Fixo">
+        <input type="tel" name="celular" placeholder="Celular" required>
+        <input type="email" name="email" placeholder="E-mail" required>
+        <input type="email" name="confirmar_email" placeholder="Confirmar E-mail" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Senha</legend>
+        <input type="password" name="senha" placeholder="Senha" required>
+        <input type="password" name="confirmar_senha" placeholder="Confirmar Senha" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Documentos</legend>
+        <label>Foto de Perfil:
+          <input type="file" name="foto_perfil" accept="image/*">
+        </label>
+        <label>Upload de Documentos:
+          <input type="file" name="documentos[]" multiple>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Escolaridade e Curso</legend>
+        <label>Escolaridade:
+          <select name="escolaridade">
+            <option value="">Selecione</option>
+            <option>Ensino Médio Incompleto</option>
+            <option>Ensino Médio Completo</option>
+            <option>Superior Incompleto</option>
+            <option>Superior Completo</option>
+          </select>
+        </label>
+
+        <label>Curso de Interesse:</label>
+        <label><input type="checkbox" name="cursos[]" value="informatica"> Informática</label>
+        <label><input type="checkbox" name="cursos[]" value="admin"> Administração</label>
+        <label><input type="checkbox" name="cursos[]" value="design"> Design</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Família</legend>
+        <input type="text" name="nome_pai" placeholder="Nome do Pai">
+        <input type="text" name="nome_mae" placeholder="Nome da Mãe">
+      </fieldset>
+
+      <fieldset>
+        <legend>Contato de Emergência</legend>
+        <input type="text" name="nome_emergencia" placeholder="Nome" required>
+        <input type="tel" name="telefone_emergencia" placeholder="Telefone" required>
+        <input type="text" name="grau_parentesco" placeholder="Parentesco" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Informações Adicionais</legend>
+        <label><input type="checkbox" name="necessidades_especiais"> Possui necessidades especiais?</label>
+        <textarea name="descricao_necessidades" placeholder="Descreva aqui..."></textarea>
+
+        <label>Preferência de Turno:</label>
+        <label><input type="radio" name="turno" value="manha"> Manhã</label>
+        <label><input type="radio" name="turno" value="tarde"> Tarde</label>
+        <label><input type="radio" name="turno" value="noite"> Noite</label>
+
+        <label><input type="checkbox" name="termos" required> Li e aceito os termos e condições.</label>
+      </fieldset>
+
+      <button type="submit">Finalizar Cadastro</button>
+      <p>Tem Cadastro?<a href="login.html">Fazer Login</a>
+    </p>
+    </form>
+  </main>
+</body>
+</html>
